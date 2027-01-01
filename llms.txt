@@ -1,0 +1,11 @@
+# Discharging inverted spins without an axis calibration
+
+Can one collective pulse reverse a population inversion without knowing which direction defines the excited state? One fixed unitary discharges N inverted spins along any unknown common Hamiltonian axis to within a bounded mean energy of informed control, and a constant loss is unavoidable for polarization bounded away from zero.
+
+- For the motivation and principal finding, start at README.md.
+- Use science/result.md for model and available spin sectors.
+- Use science/inversion.md for the window construction and the energy lower bound.
+- Read references/README.md for the boundary with prior work and learning/README.md for the source bridge and dependencies.
+- Reproduce the finite cases with python3 verification/check.py. See verification/README.md for scope.
+
+The Hamiltonian and initial polarization share an unknown axis. Distinguish the mean work of a driven unitary from a guaranteed battery transfer.
